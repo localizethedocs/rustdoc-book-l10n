@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: The rustdoc book\n"
-"POT-Creation-Date: 2026-09-15T13:36:36Z\n"
+"POT-Creation-Date: 2026-12-02T05:41:24Z\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -28,16 +28,16 @@ msgstr ""
 #: src/command-line-arguments.md:76 src/command-line-arguments.md:88
 #: src/command-line-arguments.md:108 src/command-line-arguments.md:125
 #: src/command-line-arguments.md:140 src/command-line-arguments.md:151
-#: src/command-line-arguments.md:163 src/command-line-arguments.md:200
-#: src/command-line-arguments.md:213 src/command-line-arguments.md:226
-#: src/command-line-arguments.md:261 src/command-line-arguments.md:274
-#: src/command-line-arguments.md:294 src/command-line-arguments.md:313
-#: src/command-line-arguments.md:325 src/command-line-arguments.md:338
-#: src/command-line-arguments.md:352 src/command-line-arguments.md:364
-#: src/command-line-arguments.md:377 src/command-line-arguments.md:389
-#: src/command-line-arguments.md:400 src/command-line-arguments.md:413
-#: src/command-line-arguments.md:427 src/command-line-arguments.md:445
-#: src/command-line-arguments.md:475
+#: src/command-line-arguments.md:163 src/command-line-arguments.md:213
+#: src/command-line-arguments.md:226 src/command-line-arguments.md:239
+#: src/command-line-arguments.md:274 src/command-line-arguments.md:287
+#: src/command-line-arguments.md:307 src/command-line-arguments.md:326
+#: src/command-line-arguments.md:338 src/command-line-arguments.md:351
+#: src/command-line-arguments.md:365 src/command-line-arguments.md:377
+#: src/command-line-arguments.md:390 src/command-line-arguments.md:402
+#: src/command-line-arguments.md:413 src/command-line-arguments.md:426
+#: src/command-line-arguments.md:440 src/command-line-arguments.md:458
+#: src/command-line-arguments.md:488
 msgid "Using this flag looks like this:"
 msgstr ""
 
@@ -227,52 +227,81 @@ msgid ""
 msgstr ""
 
 #: src/command-line-arguments.md:198
-msgid "`--test`: run code examples as tests"
+msgid ""
+"`--remap-path-scope`: Scopes to which the source remapping should be done"
+msgstr ""
+
+#: src/command-line-arguments.md:200
+msgid "This flag is the equivalent flag from `rustc` `--remap-path-scope`."
+msgstr ""
+
+#: src/command-line-arguments.md:202
+msgid ""
+"Defines which scopes of paths should be remapped by --remap-path-prefix."
+msgstr ""
+
+#: src/command-line-arguments.md:204
+msgid "`documentation` scope"
 msgstr ""
 
 #: src/command-line-arguments.md:206
+msgid ""
+"`rustdoc` (and by extension `rustc`) have a special `documentation` "
+"remapping scope, it permits remapping source paths that ends up in the "
+"generated documentation."
+msgstr ""
+
+#: src/command-line-arguments.md:209
+msgid "It can specified with `--remap-path-scope=documentation`."
+msgstr ""
+
+#: src/command-line-arguments.md:211
+msgid "`--test`: run code examples as tests"
+msgstr ""
+
+#: src/command-line-arguments.md:219
 msgid ""
 "This flag will run your code examples as tests. For more, see [the chapter "
 "on documentation tests](write-documentation/documentation-tests.md)."
 msgstr ""
 
-#: src/command-line-arguments.md:209
+#: src/command-line-arguments.md:222
 msgid "See also `--test-args` and `--test-run-directory`."
 msgstr ""
 
-#: src/command-line-arguments.md:211
+#: src/command-line-arguments.md:224
 msgid "`--test-args`: pass options to test runner"
 msgstr ""
 
-#: src/command-line-arguments.md:219
+#: src/command-line-arguments.md:232
 msgid ""
 "This flag will pass options to the test runner when running documentation "
 "tests. For more, see [the chapter on documentation tests](write-"
 "documentation/documentation-tests.md)."
 msgstr ""
 
-#: src/command-line-arguments.md:222 src/command-line-arguments.md:235
+#: src/command-line-arguments.md:235 src/command-line-arguments.md:248
 msgid "See also `--test`."
 msgstr ""
 
-#: src/command-line-arguments.md:224
+#: src/command-line-arguments.md:237
 msgid "`--test-run-directory`: run code examples in a specific directory"
 msgstr ""
 
-#: src/command-line-arguments.md:232
+#: src/command-line-arguments.md:245
 msgid ""
 "This flag will run your code examples in the specified working directory. "
 "For more, see [the chapter on documentation tests](write-documentation/"
 "documentation-tests.md)."
 msgstr ""
 
-#: src/command-line-arguments.md:237
+#: src/command-line-arguments.md:250
 msgid ""
 "`--test-runtool`, `--test-runtool-arg`: program to run tests with; args to "
 "pass to it"
 msgstr ""
 
-#: src/command-line-arguments.md:239
+#: src/command-line-arguments.md:252
 msgid ""
 "A doctest wrapper program can be specified with the `--test-runtool` flag. "
 "Rustdoc will execute that wrapper instead of the doctest executable when "
@@ -281,53 +310,53 @@ msgid ""
 "doctest executable to run."
 msgstr ""
 
-#: src/command-line-arguments.md:245
+#: src/command-line-arguments.md:258
 msgid "Using these options looks like this:"
 msgstr ""
 
-#: src/command-line-arguments.md:251
+#: src/command-line-arguments.md:264
 msgid ""
 "For example, if you want to run your doctests under valgrind you might run:"
 msgstr ""
 
-#: src/command-line-arguments.md:257
+#: src/command-line-arguments.md:270
 msgid ""
 "Another use case would be to run a test inside an emulator, or through a "
 "Virtual Machine."
 msgstr ""
 
-#: src/command-line-arguments.md:259
+#: src/command-line-arguments.md:272
 msgid "`--target`: generate documentation for the specified target triple"
 msgstr ""
 
-#: src/command-line-arguments.md:267
+#: src/command-line-arguments.md:280
 msgid ""
 "Similar to the `--target` flag for `rustc`, this generates documentation for "
 "a target triple that's different than your host triple."
 msgstr ""
 
-#: src/command-line-arguments.md:270
+#: src/command-line-arguments.md:283
 msgid "All of the usual caveats of cross-compiling code apply."
 msgstr ""
 
-#: src/command-line-arguments.md:272
+#: src/command-line-arguments.md:285
 msgid "`--default-theme`: set the default theme"
 msgstr ""
 
-#: src/command-line-arguments.md:280
+#: src/command-line-arguments.md:293
 msgid ""
 "Sets the default theme (for users whose browser has not remembered a "
 "previous theme selection from the on-page theme picker)."
 msgstr ""
 
-#: src/command-line-arguments.md:283
+#: src/command-line-arguments.md:296
 msgid ""
 "The supplied value should be the lowercase version of the theme name. The "
 "set of available themes can be seen in the theme picker in the generated "
 "output."
 msgstr ""
 
-#: src/command-line-arguments.md:287
+#: src/command-line-arguments.md:300
 msgid ""
 "Note that the set of available themes - and their appearance - is not "
 "necessarily stable from one rustdoc version to the next.  If the requested "
@@ -335,126 +364,126 @@ msgid ""
 "instead."
 msgstr ""
 
-#: src/command-line-arguments.md:292
+#: src/command-line-arguments.md:305
 msgid "`--markdown-css`: include more CSS files when rendering markdown"
 msgstr ""
 
-#: src/command-line-arguments.md:300
+#: src/command-line-arguments.md:313
 msgid ""
 "When rendering Markdown files, this will create a `<link>` element in the "
 "`<head>` section of the generated HTML. For example, with the invocation "
 "above,"
 msgstr ""
 
-#: src/command-line-arguments.md:304
+#: src/command-line-arguments.md:317
 msgid "\"stylesheet\""
 msgstr ""
 
-#: src/command-line-arguments.md:304
+#: src/command-line-arguments.md:317
 msgid "\"text/css\""
 msgstr ""
 
-#: src/command-line-arguments.md:304
+#: src/command-line-arguments.md:317
 msgid "\"foo.css\""
 msgstr ""
 
-#: src/command-line-arguments.md:307
+#: src/command-line-arguments.md:320
 msgid "will be added."
 msgstr ""
 
-#: src/command-line-arguments.md:309
+#: src/command-line-arguments.md:322
 msgid "When rendering Rust files, this flag is ignored."
 msgstr ""
 
-#: src/command-line-arguments.md:311
+#: src/command-line-arguments.md:324
 msgid "`--html-in-header`: include more HTML in `<head>`"
 msgstr ""
 
-#: src/command-line-arguments.md:320
+#: src/command-line-arguments.md:333
 msgid ""
 "This flag takes a list of files, and inserts them into the `<head>` section "
 "of the rendered documentation."
 msgstr ""
 
-#: src/command-line-arguments.md:323
+#: src/command-line-arguments.md:336
 msgid "`--html-before-content`: include more HTML before the content"
 msgstr ""
 
-#: src/command-line-arguments.md:332
+#: src/command-line-arguments.md:345
 msgid ""
 "This flag takes a list of files, and inserts them inside the `<body>` tag "
 "but before the other content `rustdoc` would normally produce in the "
 "rendered documentation."
 msgstr ""
 
-#: src/command-line-arguments.md:336
+#: src/command-line-arguments.md:349
 msgid "`--html-after-content`: include more HTML after the content"
 msgstr ""
 
-#: src/command-line-arguments.md:345
+#: src/command-line-arguments.md:358
 msgid ""
 "This flag takes a list of files, and inserts them before the `</body>` tag "
 "but after the other content `rustdoc` would normally produce in the rendered "
 "documentation."
 msgstr ""
 
-#: src/command-line-arguments.md:350
+#: src/command-line-arguments.md:363
 msgid "`--markdown-playground-url`: control the location of the playground"
 msgstr ""
 
-#: src/command-line-arguments.md:358
+#: src/command-line-arguments.md:371
 msgid ""
 "When rendering a Markdown file, this flag gives the base URL of the Rust "
 "Playground, to use for generating `Run` buttons."
 msgstr ""
 
-#: src/command-line-arguments.md:362
+#: src/command-line-arguments.md:375
 msgid "`--markdown-no-toc`: don't generate a table of contents"
 msgstr ""
 
-#: src/command-line-arguments.md:370
+#: src/command-line-arguments.md:383
 msgid ""
 "When generating documentation from a Markdown file, by default, `rustdoc` "
 "will generate a table of contents. This flag suppresses that, and no TOC "
 "will be generated."
 msgstr ""
 
-#: src/command-line-arguments.md:375
+#: src/command-line-arguments.md:388
 msgid "`-e`/`--extend-css`: extend rustdoc's CSS"
 msgstr ""
 
-#: src/command-line-arguments.md:384
+#: src/command-line-arguments.md:397
 msgid ""
 "With this flag, the contents of the files you pass are included at the "
 "bottom of the `theme.css` file."
 msgstr ""
 
-#: src/command-line-arguments.md:387
+#: src/command-line-arguments.md:400
 msgid "`--sysroot`: override the system root"
 msgstr ""
 
-#: src/command-line-arguments.md:395
+#: src/command-line-arguments.md:408
 msgid ""
 "Similar to `rustc --sysroot`, this lets you change the sysroot `rustdoc` "
 "uses when compiling your code."
 msgstr ""
 
-#: src/command-line-arguments.md:398
+#: src/command-line-arguments.md:411
 msgid "`--edition`: control the edition of docs and doctests"
 msgstr ""
 
-#: src/command-line-arguments.md:407
+#: src/command-line-arguments.md:420
 msgid ""
 "This flag allows `rustdoc` to treat your rust code as the given edition. It "
 "will compile doctests with the given edition as well. As with `rustc`, the "
 "default edition that `rustdoc` will use is `2015` (the first edition)."
 msgstr ""
 
-#: src/command-line-arguments.md:411
+#: src/command-line-arguments.md:424
 msgid "`--theme`: add a theme to the documentation output"
 msgstr ""
 
-#: src/command-line-arguments.md:419
+#: src/command-line-arguments.md:432
 msgid ""
 "`rustdoc`'s default output includes two themes: `light` (the default) and "
 "`dark`. This flag allows you to add custom themes to the output. Giving a "
@@ -464,11 +493,11 @@ msgid ""
 "documentation."
 msgstr ""
 
-#: src/command-line-arguments.md:425
+#: src/command-line-arguments.md:438
 msgid "`--check-theme`: verify custom themes against the default theme"
 msgstr ""
 
-#: src/command-line-arguments.md:433
+#: src/command-line-arguments.md:446
 msgid ""
 "While `rustdoc`'s HTML output is more-or-less consistent between versions, "
 "there is no guarantee that a theme file will have the same effect. The `--"
@@ -477,36 +506,36 @@ msgid ""
 "that it implements the same CSS rules as the official `light` theme."
 msgstr ""
 
-#: src/command-line-arguments.md:439
+#: src/command-line-arguments.md:452
 msgid ""
 "`--check-theme` is a separate mode in `rustdoc`. When `rustdoc` sees the `--"
 "check-theme` flag, it discards all other flags and only performs the CSS "
 "rule comparison operation."
 msgstr ""
 
-#: src/command-line-arguments.md:443
+#: src/command-line-arguments.md:456
 msgid "`--crate-version`: control the crate version"
 msgstr ""
 
-#: src/command-line-arguments.md:451
+#: src/command-line-arguments.md:464
 msgid ""
-"When `rustdoc` receives this flag, it will print an extra \"Version "
-"(version)\" into the sidebar of the crate root's docs. You can use this flag "
-"to differentiate between different versions of your library's documentation."
+"When `rustdoc` receives this flag, it will print an extra \"Version (version)"
+"\" into the sidebar of the crate root's docs. You can use this flag to "
+"differentiate between different versions of your library's documentation."
 msgstr ""
 
-#: src/command-line-arguments.md:455
+#: src/command-line-arguments.md:468
 msgid "`--emit`: control the types of output for rustdoc to emit"
 msgstr ""
 
-#: src/command-line-arguments.md:457
+#: src/command-line-arguments.md:470
 msgid ""
 "This flag controls the types of output by rustdoc. It accepts a comma-"
 "separated list of values, and may be specified multiple times. The valid "
 "emit kinds are:"
 msgstr ""
 
-#: src/command-line-arguments.md:460
+#: src/command-line-arguments.md:473
 msgid ""
 "`html-static-files` --- Generates shared static files whose contents are "
 "tied to a specific toolchain version. These are written with a filename that "
@@ -515,51 +544,51 @@ msgid ""
 "Control: immutable` directive."
 msgstr ""
 
-#: src/command-line-arguments.md:465
+#: src/command-line-arguments.md:478
 msgid ""
 "`html-non-static-files` --- Generates files based on the crate(s) being "
 "documented. These file names need to be deterministic so there is no content-"
 "hash in their file names."
 msgstr ""
 
-#: src/command-line-arguments.md:468
+#: src/command-line-arguments.md:481
 msgid ""
 "`dep-info` --- Generates a file with Makefile syntax that indicates all the "
 "source files that were loaded to document the crate. The default output "
 "filename is `CRATE_NAME.d`. This emit type can can optionally be followed by "
 "`=` to specify an explicit output path, for example, `--emit=dep-info=/path/"
-"to/foo.d`. The output can be sent to stdout by specifying `-` as the path (e."
-"g., `--emit=dep-info=-`)."
+"to/foo.d`. The output can be sent to stdout by specifying `-` as the path "
+"(e.g., `--emit=dep-info=-`)."
 msgstr ""
 
-#: src/command-line-arguments.md:481
+#: src/command-line-arguments.md:494
 msgid ""
-"If not specified, the default emit types would be `--emit=html-static-files,"
-"html-non-static-files`."
+"If not specified, the default emit types would be `--emit=html-static-"
+"files,html-non-static-files`."
 msgstr ""
 
-#: src/command-line-arguments.md:484
+#: src/command-line-arguments.md:497
 msgid ""
 "Output files are written to the current directory unless the `--out-dir` "
 "flag is used."
 msgstr ""
 
-#: src/command-line-arguments.md:486
+#: src/command-line-arguments.md:499
 msgid "`-`: load source code from the standard input"
 msgstr ""
 
-#: src/command-line-arguments.md:488
+#: src/command-line-arguments.md:501
 msgid ""
 "If you specify `-` as the INPUT on the command line, then `rustdoc` will "
 "read the source code from stdin (standard input stream) until the EOF, "
 "instead of the file system with an otherwise specified path."
 msgstr ""
 
-#: src/command-line-arguments.md:492
+#: src/command-line-arguments.md:505
 msgid "`@path`: load command-line flags from a path"
 msgstr ""
 
-#: src/command-line-arguments.md:494
+#: src/command-line-arguments.md:507
 msgid ""
 "If you specify `@path` on the command-line, then it will open `path` and "
 "read command line options from it. These options are one per line; a blank "
@@ -567,29 +596,29 @@ msgid ""
 "endings, and must be encoded as UTF-8."
 msgstr ""
 
-#: src/command-line-arguments.md:499
+#: src/command-line-arguments.md:512
 msgid "`--passes`: add more rustdoc passes"
 msgstr ""
 
-#: src/command-line-arguments.md:501 src/command-line-arguments.md:506
+#: src/command-line-arguments.md:514 src/command-line-arguments.md:519
 msgid ""
 "This flag is **deprecated**. For more details on passes, see [the chapter on "
 "them](deprecated-features.md#passes)."
 msgstr ""
 
-#: src/command-line-arguments.md:504
+#: src/command-line-arguments.md:517
 msgid "`--no-defaults`: don't run default passes"
 msgstr ""
 
-#: src/command-line-arguments.md:509
+#: src/command-line-arguments.md:522
 msgid "`-r`/`--input-format`: input format"
 msgstr ""
 
-#: src/command-line-arguments.md:511
+#: src/command-line-arguments.md:524
 msgid "This flag is **deprecated** and **has no effect**."
 msgstr ""
 
-#: src/command-line-arguments.md:513
+#: src/command-line-arguments.md:526
 msgid ""
 "Rustdoc only supports Rust source code and Markdown input formats. If the "
 "file ends in `.md` or `.markdown`, `rustdoc` treats it as a Markdown file. "
