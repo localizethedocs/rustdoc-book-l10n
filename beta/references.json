@@ -37,9 +37,9 @@
     "branch" : "beta",
     "commit" : 
     {
-      "date" : "2026-04-20 06:11:26 +0000",
-      "hash" : "8489f1adbe1c8f8921cf18b9962cf565237a5489",
-      "title" : "Auto merge of #155402 - cuviper:beta-next, r=cuviper"
+      "date" : "2026-12-12 09:06:56 +0000",
+      "hash" : "6e31388c6c7cbb58ebaff166c1f1b45d3fce77e4",
+      "title" : "Auto merge of #167450 - JonathanBrouwer:beta-next, r=JonathanBrouwer"
     }
   },
   "type" : "branch",
