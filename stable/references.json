@@ -37,9 +37,9 @@
     "branch" : "stable",
     "commit" : 
     {
-      "date" : "2026-04-14 19:55:32 +0000",
-      "hash" : "59807616e1fa2540724bfbac14d7976d7e4a3860",
-      "title" : "Auto merge of #155283 - jieyouxu:revert-gnullvm-link-shared-stable, r=Mark-Simulacrum"
+      "date" : "2026-12-21 00:03:08 +0000",
+      "hash" : "5f2b1546425706c9cbf196c22a632931e85a8440",
+      "title" : "Auto merge of #167947 - Mark-Simulacrum:stable-next, r=Mark-Simulacrum"
     }
   },
   "type" : "branch",
