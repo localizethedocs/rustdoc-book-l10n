@@ -37,9 +37,9 @@
     "branch" : "stable",
     "commit" : 
     {
-      "date" : "2026-04-14 19:55:32 +0000",
-      "hash" : "59807616e1fa2540724bfbac14d7976d7e4a3860",
-      "title" : "Auto merge of #155283 - jieyouxu:revert-gnullvm-link-shared-stable, r=Mark-Simulacrum"
+      "date" : "2026-12-22 21:43:38 +0000",
+      "hash" : "4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
+      "title" : "Auto merge of #168068 - theemathas:revert-stab-into-ok-err, r=Mark-Simulacrum"
     }
   },
   "type" : "branch",
